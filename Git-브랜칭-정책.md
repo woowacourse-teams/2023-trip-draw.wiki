@@ -138,7 +138,7 @@ gitGraph
     merge develop-android
 
     checkout main
-    merge release-1.0.0
+    merge release-1.0.0 tag:"1.0.0"
 
     checkout develop-backend
     merge release-1.0.0
@@ -154,11 +154,12 @@ gitGraph
     commit
 
     checkout main
-    merge hotfix
+    merge hotfix tag:"1.0.1"
 
     checkout develop-backend
     merge hotfix
     
     checkout develop-android
     merge hotfix
+
 ```
