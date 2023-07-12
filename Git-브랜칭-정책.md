@@ -115,3 +115,50 @@ Git-Flow의 변형으로 전략을 정했다.
 - github label
 
   - pull request 라벨 추가 
+
+
+##
+
+```mermaid
+gitGraph
+    commit
+    branch develop-backend
+    branch develop-android
+    branch release-1.0.0
+
+    checkout develop-backend
+    commit
+    commit
+
+    checkout develop-android
+    commit
+
+    checkout release-1.0.0
+    merge develop-backend
+    merge develop-android
+
+    checkout main
+    merge release-1.0.0
+
+    checkout develop-backend
+    merge release-1.0.0
+
+    checkout develop-android
+    merge release-1.0.0
+
+    checkout main
+    commit
+    branch hotfix
+
+    checkout hotfix
+    commit
+
+    checkout main
+    merge hotfix
+
+    checkout develop-backend
+    merge hotfix
+    
+    checkout develop-android
+    merge hotfix
+```
